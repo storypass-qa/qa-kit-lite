@@ -1,0 +1,25 @@
+qa-kit Lite — StoryPass Free Licence
+Copyright (c) 2025-2026 StoryPass (https://storypass-qa.com) · team@storypass-qa.com
+
+Permission is granted, free of charge, to any person or organization to:
+  1. install and use this software (the "qa-story-review" and "qa-xray-tests"
+     plugins, their skills, scripts, templates and documentation) for personal
+     work and for work at their company, including a whole team;
+  2. modify the skills, scripts and configuration for their own internal use;
+  3. keep private internal copies (for example a private company Git repository)
+     so their team can install and update it.
+
+You may not:
+  a. sell, sublicense or rent this software or a modified version of it;
+  b. re-publish copies of it, modified or not, in another public place
+     (another public repository, a public download link, a marketplace listing).
+     To recommend it, share https://storypass-qa.com/en/get-started-lite/ or
+     the official repository.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL STORYPASS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Full terms: https://storypass-qa.com/en/terms/
