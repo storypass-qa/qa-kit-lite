@@ -1,0 +1,21 @@
+{
+  "name": "qa-story-review",
+  "displayName": "QA Story Review",
+  "version": "1.3.1",
+  "description": "Reviews a Jira Story before tests are written: Story ↔ Figma ↔ data sources/docs, finds vague or contradictory points, comments QA#n questions tagging the right person per role after approval; when the BA answers (on Jira or pasted into the chat), settles them, updates the tests waiting on the BA in Xray and records the decisions. Jira Cloud and Server/DC.",
+  "author": {
+    "name": "StoryPass",
+    "email": "team@storypass-qa.com",
+    "url": "https://storypass-qa.com/en/"
+  },
+  "homepage": "https://storypass-qa.com/en/get-started-lite/",
+  "keywords": [
+    "qa",
+    "story-review",
+    "requirements",
+    "jira",
+    "figma",
+    "xray",
+    "english"
+  ]
+}
