@@ -1,0 +1,75 @@
+{
+  "_note": "Project config, shared by qa-story-review and qa-xray-tests. NEVER put tokens/passwords here. Empty keys = not set up yet (the skills fill them when needed). Keys starting with '_' are notes, ignored by the tools.",
+  "version": 1,
+  "project": {
+    "name": "Project name"
+  },
+  "storage": {
+    "mode": "local"
+  },
+  "jira": {
+    "deployment": "",
+    "base_url": "https://yourcompany.atlassian.net",
+    "project_key": "PROJ",
+    "story_issue_types": [
+      "Story"
+    ],
+    "bug_issue_types": [
+      "Bug"
+    ],
+    "attachments_download": true,
+    "link_types": {
+      "tests": "Tests"
+    },
+    "valid_priorities": [],
+    "statuses": {
+      "done": ""
+    },
+    "sprint_field": ""
+  },
+  "xray": {
+    "deployment": "",
+    "cloud_region": "",
+    "test_issue_type": "Test",
+    "test_set_issue_type": "Test Set",
+    "test_plan_issue_type": "Test Plan",
+    "test_execution_issue_type": "Test Execution",
+    "status_names": {}
+  },
+  "labels": {
+    "use_type_labels": true,
+    "type_labels": {
+      "DATA": "qa-data",
+      "API": "qa-api",
+      "FUNC": "qa-func",
+      "UI": "qa-ui",
+      "MANUAL": "qa-manual"
+    },
+    "waiting_ba": "waiting-ba",
+    "waiting_ba_blocking": "waiting-ba-blocking",
+    "regression": "regression",
+    "obsolete": "obsolete"
+  },
+  "figma": {
+    "enabled": true,
+    "quota_note": "View/Collab seats only get a few Figma calls a month — prefer exported PNGs when calls run out"
+  },
+  "design": {
+    "dir": "design"
+  },
+  "code_repo": {
+    "enabled": false,
+    "github": "org/app",
+    "local_path": "~/code/app",
+    "base_branch": "develop",
+    "docs_paths": [
+      "docs/"
+    ],
+    "api_src": "",
+    "fe_src": ""
+  },
+  "standards": {
+    "data_rules": "",
+    "display_rules": ""
+  }
+}
