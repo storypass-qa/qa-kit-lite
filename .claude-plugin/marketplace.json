@@ -1,0 +1,20 @@
+{
+  "name": "qa-story-xray-marketplace",
+  "description": "qa-kit Lite (StoryPass's free trial, English edition): 2 standalone QA plugins — qa-story-review (Story review) and qa-xray-tests (test cases + Xray)",
+  "owner": {
+    "name": "StoryPass",
+    "email": "team@storypass-qa.com"
+  },
+  "plugins": [
+    {
+      "name": "qa-story-review",
+      "source": "./qa-story-review",
+      "description": "Review Jira Stories before writing tests, comment questions for the BA, settle them when the BA answers."
+    },
+    {
+      "name": "qa-xray-tests",
+      "source": "./qa-xray-tests",
+      "description": "Design test cases, import them to Xray, create Test Executions, add tests when the Story changes."
+    }
+  ]
+}
